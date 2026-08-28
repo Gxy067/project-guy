@@ -9,18 +9,12 @@ venv/
 env/
 .cache/
 
-# Dataset folders & media files
+# Dataset folders & raw/processed image data
 data/
 datasets/
 downloads/
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.webp
 
-# Environment variables & Kaggle credentials
+# Environment variables & credentials
 .env
 .env.local
 kaggle.json
